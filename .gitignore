@@ -1,5 +1,4 @@
 node_modules
-.env
 
 # Hardhat files
 /cache
@@ -18,3 +17,13 @@ ignition/deployments/chain-31337
 
 # deployments
 # ignition/deployments
+
+# Remix IDE additions
+contracts/.states
+contracts/artifacts
+contracts/.deps
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
